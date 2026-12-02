@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mercado Bom Preço - compre online com entrega rápida.">
+  <title>Mercado Bom Preço</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#app" class="pular">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-in">
+      <a href="#/loja" class="logo" aria-label="Mercado Bom Preço - página inicial">🛒 <span>Mercado Bom Preço</span></a>
+
+      <button id="btn-menu" class="btn-icone menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+
+      <nav id="nav" class="nav" aria-label="Navegação principal">
+        <a href="#/loja">🛍️ Loja</a>
+        <span class="nav-sep">Administração</span>
+        <a href="#/produtos">📦 Produtos</a>
+        <a href="#/categorias">🏷️ Categorias</a>
+        <a href="#/pedidos">🧾 Pedidos</a>
+      </nav>
+
+      <button id="btn-carrinho" class="btn carrinho-btn" aria-label="Abrir carrinho">
+        🧺 <span class="carrinho-txt">Carrinho</span> <span id="cart-count" class="badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <footer class="rodape">
+    <p><strong>Mercado Bom Preço</strong> · Seg a Sáb 7h–22h · Dom 8h–20h</p>
+    <p class="muted">Projeto de demonstração · dados fictícios</p>
+  </footer>
+
+  <div id="overlay" class="overlay"></div>
+  <aside id="cart" class="drawer" aria-label="Carrinho de compras" aria-hidden="true"></aside>
+
+  <dialog id="modal"></dialog>
+  <dialog id="confirm"></dialog>
+  <div id="toasts" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
